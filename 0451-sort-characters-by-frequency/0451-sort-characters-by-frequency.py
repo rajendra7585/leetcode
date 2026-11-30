@@ -4,10 +4,12 @@ class Solution:
         ans=""
         for i in s:
             m[i]=m.get(i,0)+1
-        d=dict(sorted(m.items(),key=lambda x:x[1],reverse=True))
-        for x,y in d.items():
-            ans+=(x*y)
+
+        d=sorted(m.items(),key=lambda x:x[1],reverse=True)
+        for k,v in d:
+            ans+=(k*v)
         return ans
+
 
 
 
