@@ -9,6 +9,7 @@ class Solution:
                 if arr[i][j]==1 and not visited[j]:
                     dfs(j)
 
+
         for i in range(n):
             if not visited[i]:
                 count+=1
