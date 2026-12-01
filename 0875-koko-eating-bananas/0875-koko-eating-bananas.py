@@ -1,12 +1,14 @@
 import math
 class Solution:
     def solve(self,piles,mid):
-        totalh=0
         n=len(piles)
+        total=0
         for i in range(n):
-            totalh+=(math.ceil(piles[i]/mid))
-        return totalh
+            total+=(math.ceil(piles[i]/mid))
+        return total
+
     def minEatingSpeed(self, piles: list[int], h: int) -> int:
+        n=len(piles)
         low=1
         high=max(piles)
         while(low<=high):
