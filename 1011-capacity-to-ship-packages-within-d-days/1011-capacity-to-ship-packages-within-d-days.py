@@ -1,20 +1,20 @@
 class Solution:
-    def solve(self,weights,d,mid):
-        n=len(weights)
-        days=1
+    def solve(self,arr,days,mid):
+        n=len(arr)
+        d=1
         load=0
         for i in range(n):
-            if load + weights[i]>mid:
-                days+=1
-                load=weights[i]
+            if load+arr[i]>mid:
+                d+=1
+                load=arr[i]
             else:
-                load+=weights[i]
-        return days<=d
+                load+=arr[i]
+        return d<=days
     def shipWithinDays(self, weights: list[int], days: int) -> int:
         n=len(weights)
         low=max(weights)
         high=sum(weights)
-        while low<=high:
+        while(low<=high):
             mid=(low+high)//2
             if self.solve(weights,days,mid):
                 high=mid-1
