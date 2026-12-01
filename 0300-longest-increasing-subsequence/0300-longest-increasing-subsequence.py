@@ -1,15 +1,13 @@
-from bisect import bisect_left
-
+import bisect
 class Solution:
     def lengthOfLIS(self, nums: list[int]) -> int:
-        temp = []
-
+        temp=[]
         for num in nums:
-            idx = bisect_left(temp, num)
-
-            if idx == len(temp):
+            idx=bisect.bisect_left(temp,num)
+            if idx==len(temp):
                 temp.append(num)
             else:
-                temp[idx] = num
-
+                temp[idx]=num
         return len(temp)
+
+        
