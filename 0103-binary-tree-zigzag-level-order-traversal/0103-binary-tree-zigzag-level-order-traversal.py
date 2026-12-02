@@ -9,7 +9,8 @@ class Solution:
     def zigzagLevelOrder(self, root: TreeNode | None) -> list[list[int]]:
         if not root:
             return []
-        q=deque([root])
+        q=deque()
+        q.append(root)
         
         ans=[]
         flag=False
