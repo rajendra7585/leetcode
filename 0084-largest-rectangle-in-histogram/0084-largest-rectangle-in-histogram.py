@@ -7,10 +7,10 @@ class Solution:
             curr=heights[i] if i<n else 0
             while st and heights[st[-1]]>curr:
                 h=heights[st.pop()]
-                if not st:
-                    w=i
-                else:
+                if st:
                     w=i-st[-1]-1
+                else:
+                    w=i
                 ans=max(ans,h*w)
             st.append(i)
         return ans
