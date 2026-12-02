@@ -13,5 +13,5 @@ class Solution:
             prev=curr
             curr=front
         return prev
-            
+
         
